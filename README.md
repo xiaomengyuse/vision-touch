@@ -16,6 +16,7 @@
 <video src="public/demo.mp4" controls width="100%" style="max-width:800px;border-radius:8px;">
   您的浏览器不支持视频播放，请 <a href="public/demo.mp4">下载演示视频</a>
 </video>
+bilibili演示视频链接: https://www.bilibili.com/video/BV1MBJG6eEWs/?vd_source=e1df64c6886905d778ef634fe2a3ad04
 
 > 📹 演示内容：手掌张开控制3D物体旋转、握拳变色、捏合缩放
 
